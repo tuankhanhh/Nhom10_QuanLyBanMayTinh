@@ -1,0 +1,51 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="MayTinh">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaMay" type="xs:string" minOccurs="0" />
+                <xs:element name="TenMay" type="xs:string" minOccurs="0" />
+                <xs:element name="CauHinh" type="xs:string" minOccurs="0" />
+                <xs:element name="HangSX" type="xs:string" minOccurs="0" />
+                <xs:element name="DonGia" type="xs:int" minOccurs="0" />
+                <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+                <xs:element name="MaNCC" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <MayTinh>
+    <MaMay>MT01</MaMay>
+    <TenMay>Dell Inspiron 15</TenMay>
+    <CauHinh>i5-1135G7, RAM 8GB, SSD 512GB</CauHinh>
+    <HangSX>Dell</HangSX>
+    <DonGia>18000000</DonGia>
+    <SoLuong>10</SoLuong>
+    <MaNCC>NCC01</MaNCC>
+  </MayTinh>
+  <MayTinh>
+    <MaMay>MT02</MaMay>
+    <TenMay>Asus Vivobook S14</TenMay>
+    <CauHinh>Ryzen 5 5500U, RAM 8GB, SSD 512GB</CauHinh>
+    <HangSX>Asus</HangSX>
+    <DonGia>16500000</DonGia>
+    <SoLuong>8</SoLuong>
+    <MaNCC>NCC02</MaNCC>
+  </MayTinh>
+  <MayTinh>
+    <MaMay>MT03</MaMay>
+    <TenMay>HP Pavilion 14</TenMay>
+    <CauHinh>i7-1165G7, RAM 16GB, SSD 1TB</CauHinh>
+    <HangSX>HP</HangSX>
+    <DonGia>21000000</DonGia>
+    <SoLuong>5</SoLuong>
+    <MaNCC>NCC03</MaNCC>
+  </MayTinh>
+</NewDataSet>
